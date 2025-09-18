@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="outer">
+        <form class="inner" onsubmit="table();return false">
+            <label for="value1">Enter the number for table:</label>
+            <input type="number" id="value1">
+
+             <label for="value2">How many times to multiply:</label>
+            <input type="number" id="value2">
+            <button id="btn" type="submit">Generate Table</button>
+        </form>
+        <br>
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
